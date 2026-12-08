@@ -1,0 +1,24 @@
+# Third-party dependencies and theme assets
+vendor/
+node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Database dumps
+*.sql
+*.sql.gz
+
+# Uploaded product images
+admins/img/
+
+# Logs
+*.log
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
