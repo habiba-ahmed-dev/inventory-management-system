@@ -41,11 +41,7 @@ No database dump came with the source, so these tables have to be created before
 
 ## Limitations
 
-- Queries are built by string concatenation, so the panel is open to SQL injection. Use prepared statements before running it anywhere real.
-- Passwords are compared in plain text.
-- `admins/index.php` calls `new mysql(...)`, which is not a PHP API. It should be `new mysqli(...)`, otherwise the login page cannot connect.
-- The update handler has a stray comma in its `UPDATE` statement and a mismatched variable name (`$extends` against `$extens`).
-- The customer-facing storefront that was part of the original project was built from a paid Bootstrap Temple theme called Boutique, whose licence does not allow redistribution, so those pages are not published here.
+This was a university learning project, so it is written for coursework rather than production. Before it could be used for real, it would need prepared statements in place of the concatenated queries, hashed passwords instead of plain-text comparison, server-side input validation, and the `mysqli` connection in `admins/index.php` corrected. The customer-facing storefront from the original project was built on a paid Bootstrap Temple theme whose licence does not allow redistribution, so those pages are not included here.
 
 ## Licence
 
